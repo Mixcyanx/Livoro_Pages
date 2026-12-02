@@ -1,3 +1,33 @@
+# LIVORO
+
+![LIVORO｜智慧復健與認知訓練遊戲系統](.github/media/project-cover.png)
+
+**智慧復健與認知訓練遊戲系統**
+
+LIVORO 的發布展示頁，整理系統定位、遊戲方向與進入方式。
+
+[開啟線上展示](https://mixcyanx.github.io/Livoro_Pages/) · [MakerLog 作品集](https://mixcyanx.github.io/makerlog/)
+
+## 專案重點
+
+- 用遊戲選單風格呈現介紹。
+- 提供背景媒體與響應式版面。
+- 原有文件包含本機開發與背景資源替換方式。
+
+## 如何開始
+
+先從線上頁面瀏覽。要在本機開發時，依下方原有文件安裝依賴。
+
+## 專案入口
+
+- [`src`](src)
+- [`package.json`](package.json)
+- [`vite.config.ts`](vite.config.ts)
+
+---
+
+## 既有文件
+
 # LIVORO 智慧復健與認知訓練遊戲系統
 
 這是一個專為 LIVORO 遊戲系統設計的高質感、科技感沉浸式發布介紹頁（Landing Page）。
